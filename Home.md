@@ -1,6 +1,6 @@
 # PoShGW2 Wiki
 
-Welcome to the PoShGW2 wiki!  Here we'll list details and info about the module and how to work with it.
+Welcome to the GW2.PS wiki!  Here we'll list details and info about the module and how to work with it.
 
 ## Categories
 
@@ -35,6 +35,6 @@ daily achievements, you can run the following command:
 ## See Also
 
 * [[Change Log]]
-* [License](/smallfoxx/PoShGW2/blob/main/LICENSE)
+* [License](/smallfoxx/GW2.PS/blob/main/LICENSE)
 
 Copyright (c) 2022 SmallFoxx
