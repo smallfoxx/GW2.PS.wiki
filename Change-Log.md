@@ -1,0 +1,9 @@
+Here to keep track of the changes to the **GW2.PS**.
+
+## Pre-Release
+
+| Version | Date | Note |
+| ------- | ---- | ---- |
+| 0.0.1.405 | 2022-09-08 | Changing commands to use GW2Profiles as originally intended rather than APIKeys. APIKeys should be stored in profiles with [[Set-GW2APIKey]]. |
+| 0.0.1.3 | 2022-09-07 | Initial publication of GW2.PS |
+
