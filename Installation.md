@@ -1,10 +1,14 @@
 The module is available from the official PowerShell Gallery with the following command:
 
+```powershell
     Install-Module -Name GW2.PS
+```
 
 However, this is still in pre-production, so if you want to use this early, you can download the contents of the [Module](/smallfoxx/GW2.PS/tree/main/Module) folder to your local system and run:
 
+```powershell
     Import-Module <pathToDownloadFolder>\GW2.PS
+```
 
 ## Setup
 
@@ -21,7 +25,9 @@ page of your ArenaNet Account:
 1. Open up the PowerShell window where you have **PoShGW2** installed
 1. Run the following command, pasting in the API Key when prompted and hit enter
 
+```powershell
     Set-GW2APIKey
+```
 
-> Note: You can optionally include the `-GW2Profile <ProfileName>` property if you would like to maintain more than one account.
+> Note: You can optionally include the `-GW2Profile <ProfileName>` property with [[Set-GW2APIKey]] if you would like to maintain more than one account.
 
