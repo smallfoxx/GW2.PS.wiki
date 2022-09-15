@@ -2,6 +2,12 @@
 
 Welcome to the GW2.PS wiki!  Here we'll list details and info about the module and how to work with it.
 
+## Why?
+
+So why in the world would someone bother with this? Mostly just an exercise to try and see if I could, and make it available in case someone else would like to tinker with it. Basically, this makes any information available via Guild Wars 2's published [APIv2](https://wiki.guildwars2.com/wiki/API:Main#Version_2_endpoints) available for any player to grab via PowerShell (either command line, script, etc). Also, as this runs on both Windows PowerShell v5.1 or PowerShell Core v6.0+, you can do this from Windows, Linux, or Mac. You could also do this from [Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-powershell), containers, or other things.
+
+You can read more about this and other commons quieries in the [[FAQ]].
+
 ## Categories
 
 Core details:
