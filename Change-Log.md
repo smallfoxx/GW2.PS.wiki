@@ -4,6 +4,7 @@ Here to keep track of the changes to the **GW2.PS**.
 
 | Version | Date | Note |
 | ------- | ---- | ---- |
+| 0.0.2.1 | 2022-09-14 | Final basic wrappers for all API endpoints |
 | 0.0.1.411 | 2022-09-09 | Expanding out commands to support more API endpoints |
 | 0.0.1.405 | 2022-09-08 | Changing commands to use GW2Profiles as originally intended rather than APIKeys. APIKeys should be stored in profiles with [[Set-GW2APIKey]]. |
 | 0.0.1.3 | 2022-09-07 | Initial publication of GW2.PS |
