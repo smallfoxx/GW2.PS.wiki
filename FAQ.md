@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-Just a few common questions that come with this module some times. Hopefully this answeres you're quick query, but if not feel free to reach out for more assistance.
+Just a few common questions that come with this module sometimes. Hopefully this answers your quick query, but if not feel free to reach out for more assistance.
 
 - [Frequently Asked Questions](#frequently-asked-questions)
   - [Why?](#why)
@@ -38,7 +38,7 @@ To exporting all of your material storage, finding the current price of anything
 
 > WARNING!! This is not the most efficient way to do this, and it could take a while if you've been accumulating materials for a while; its just an example.
 
-Also, check out [[Examples]] for more oppurtunities.
+Also, check out [[Examples]] for more opportunities.
 
 ## If I'm using an online app that uses API, why would I want to use this?
 
