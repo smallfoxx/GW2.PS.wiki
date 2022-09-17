@@ -1,7 +1,7 @@
 
 So, say you want to have all the skins on the Black Lion Trading Post that you have not already unlocked.  The first thing you will want to do is make sure you have GW2.PS [[installed and setup|Installation]].
 
-Full script available at [AllLockedSkinsOnTP.ps1](./Examples/AllLockedSkinsOnTP.ps1).
+Full script available at [AllLockedSkinsOnTP.ps1](./Example-Files/AllLockedSkinsOnTP.ps1).
 
 > WARNING:  This script can take a while to run.  You may just want to kick this off and then walk away.
 
