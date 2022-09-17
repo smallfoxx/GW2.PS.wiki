@@ -43,7 +43,7 @@ Once the module is installed and setup, you can then run common commands to retr
 
     Get-GW2Achievement -Daily
 
-Also, check out [[Examples2]] for more details.
+Also, check out [[Examples]] for more details.
 
 ## See Also
 
