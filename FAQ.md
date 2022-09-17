@@ -38,8 +38,10 @@ To exporting all of your material storage, finding the current price of anything
 
 > WARNING!! This is not the most efficient way to do this, and it could take a while if you've been accumulating materials for a while; its just an example.
 
+Also, check out [[Examples]] for more oppurtunities.
+
 ## If I'm using an online app that uses API, why would I want to use this?
 
 Professionally, well built sites have been out there for a long time and doing an excellent job of correlating and displaying the data available. And many have very unique and useful solutions that this project will never touch. However, there maybe small nuance items that you may want to achieve they don't quite solve, your not comfortable giving access of your information to third parties, or you just like to tinker; these are all things GW2.PS can help with.
 
-GW2.PS gives you full access to all of the API endpoints with simple PowerShell commands and building documentation to use yourself. You can even use it to generate specifically limited subtokens that can be used in place of API Keys to grant short term and/or specific access to your account (see [[Get-GW2Subtoken]]).  This is just another tool in your toolbelt (and you don't even have to play an engi).
+GW2.PS gives you full access to all of the API endpoints with simple PowerShell commands and building documentation to use yourself. You can even use it to generate specifically limited subtokens that can be used in place of API Keys to grant short term and/or specific access to your account (see [[New-GW2Subtoken]]).  This is just another tool in your toolbelt (and you don't even have to play an engi).

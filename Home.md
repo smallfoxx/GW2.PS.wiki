@@ -16,6 +16,12 @@ Core details:
 
 Command sections:
 
+For a list of all commands, use this command after installing the module:
+
+```powershell
+Get-Command -Module GW2.PS
+```
+
 * [[Account]]
 * [[Character]]
 * [[Achievement]]
@@ -33,10 +39,11 @@ Command sections:
 
 ## Example(s)
 
-Once the module is installed and setup, you can then run common commands to retrieve data about your account.  For example, if you would like to retrieve your
-daily achievements, you can run the following command:
+Once the module is installed and setup, you can then run common commands to retrieve data about your account.  For example, if you would like to retrieve your daily achievements, you can run the following command:
 
     Get-GW2Achievement -Daily
+
+Also, check out [[Examples]] for more details.
 
 ## See Also
 
