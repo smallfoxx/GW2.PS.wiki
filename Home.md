@@ -8,6 +8,13 @@ So why in the world would someone bother with this? Mostly just an exercise to t
 
 You can read more about this and other commons quieries in the [[FAQ]].
 
+## Submodules
+
+The parent module GW2.PS is actually made up a few sub modules to organize the commands together and potentially minimize the footprint of the modules.
+
+* [[GW2.PS.API]] = Commands directly interfacing with the [[GW2 API]]
+* [[GW2.PS.Cache]] = Commands used to store and retrieve information from local temporary storage.
+
 ## Categories
 
 Core details:
