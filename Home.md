@@ -31,8 +31,8 @@ Get-Command -Module GW2.PS
 
 * #### **API Based**
   * [[Account]]
-  * [[Character]]
-  * [[Achievement]]
+  * [[Characters]]
+  * [[Achievements]]
   * [[Items]]
   * [[Daily]]
   * [[Mechanics]]
