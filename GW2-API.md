@@ -1,0 +1,1 @@
+Arena Net has made a lot of information about the items, characters, account, achievements, and other details about your experience in Guild Wars 2 available via an Application Program Interface (API).  The current iteration is [APIv2](https://wiki.guildwars2.com/wiki/API:Main#Version_2_endpoints).
