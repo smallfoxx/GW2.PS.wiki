@@ -22,20 +22,25 @@ For a list of all commands, use this command after installing the module:
 Get-Command -Module GW2.PS
 ```
 
-* [[Account]]
-* [[Character]]
-* [[Achievement]]
-* [[Items]]
-* [[Daily]]
-* [[Mechanics]]
-* [[Guild]]
-* [[Home Instance]]
-* [[Map]]
-* [[Story]]
-* [[Trading Post]]
-* [[PvP]]
-* [[WvW]]
-* [[Miscellaneous]]
+* #### **API Based**
+  * [[Account]]
+  * [[Character]]
+  * [[Achievement]]
+  * [[Items]]
+  * [[Daily]]
+  * [[Mechanics]]
+  * [[Guild]]
+  * [[Home Instance]]
+  * [[Map]]
+  * [[Story]]
+  * [[Trading Post]]
+  * [[PvP]]
+  * [[WvW]]
+  * [[Miscellaneous]]
+
+* #### Optimization
+  * [[Cache]]
+  * [[Grouping]]
 
 ## Example(s)
 
