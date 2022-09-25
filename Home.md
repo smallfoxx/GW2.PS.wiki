@@ -14,6 +14,7 @@ The parent module GW2.PS is actually made up a few sub modules to organize the c
 
 * [[GW2.PS.API]] = Commands directly interfacing with the [[GW2 API]]
 * [[GW2.PS.Cache]] = Commands used to store and retrieve information from local temporary storage.
+* [[GW2.PS.LiteDB]] = For working with data stored in a local copy of the API in a [[LiteDB]] database for faster retrieval of static content.
 
 ## Categories
 
