@@ -6,6 +6,8 @@ Perhaps you're looking to track how much [Imperial Favor](https://wiki.guildwars
 Full script available at [HowManyImperialFavor.ps1](https://raw.githubusercontent.com/smallfoxx/GW2.PS/main/Examples/Scripts/HowManyImperialFavor.ps1).  Some additional filtering and checks are included with the full script.
 
 ```powershell
+$TargetFavor = 10000
+
 $ImperialFavorID = '97233'
 $ImperialFavorCurrID = '68'
 $WritIDs = @('95692', '96561', '96533', '96680')
