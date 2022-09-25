@@ -1,7 +1,7 @@
 
 So, say you want to have all the skins on the Black Lion Trading Post that you have not already unlocked.  The first thing you will want to do is make sure you have GW2.PS [[installed and setup|Installation]].
 
-> UPDATE!! With inclusion of version v0.2, there is now a local database based in LiteDB to cache details of the API that are generally static. There is an updated version of this script to utilize these features that runs in <3 minutes. However, data must be downloaded first using `Import-GW2EndpointData -Core`.  Listed below is first the new DB version, but there is a previous version that is pre-database that will still work as well.
+> UPDATE!! With inclusion of version v0.2, there is now a local database based in LiteDB to cache details of the API that are generally static. There is an updated version of this script to utilize these features that runs in ~5 minutes. However, data must be downloaded first using `Import-GW2EndpointData -Core`.  Listed below is first the new DB version, but there is a previous version that is pre-database that will still work as well.
 
 ## LiteDB Enabled version
 
