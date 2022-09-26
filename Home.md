@@ -58,6 +58,10 @@ Once the module is installed and setup, you can then run common commands to retr
 
 Also, check out [[Examples]] for more details.
 
+## Support
+
+This is a voluntary, community based project, so we'll help out as we can but nothing is guaranteed.  Come join us on our [[Discord Server]] and stumble your way through with us!
+
 ## See Also
 
 * [[Change Log]]
