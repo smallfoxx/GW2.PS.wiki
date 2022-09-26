@@ -9,6 +9,7 @@ Just a few common questions that come with this module sometimes. Hopefully this
   - [Where I can use this?](#where-i-can-use-this)
   - [What can I do with this mess?](#what-can-i-do-with-this-mess)
   - [If I'm using an online app that uses API, why would I want to use this?](#if-im-using-an-online-app-that-uses-api-why-would-i-want-to-use-this)
+  - [I need some more help](#i-need-some-more-help)
 
 ## Why?
 
@@ -45,3 +46,7 @@ Also, check out [[Examples]] for more opportunities.
 Professionally, well built sites have been out there for a long time and doing an excellent job of correlating and displaying the data available. And many have very unique and useful solutions that this project will never touch. However, there maybe small nuance items that you may want to achieve they don't quite solve, your not comfortable giving access of your information to third parties, or you just like to tinker; these are all things GW2.PS can help with.
 
 GW2.PS gives you full access to all of the API endpoints with simple PowerShell commands and building documentation to use yourself. You can even use it to generate specifically limited subtokens that can be used in place of API Keys to grant short term and/or specific access to your account (see [[New-GW2Subtoken]]).  This is just another tool in your toolbelt (and you don't even have to play an engi).
+
+## I need some more help
+
+We can't list everything here and its understandable you might need something else.  However, this is an open community project so we can't give round the clock, persistent, guaranteed support.  BUT, we're happy to help when we can at our [[Discord Server]] (also available directly [here](https://discord.gg/Jx4q93wgFU)).
